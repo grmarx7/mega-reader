@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Mega Reader</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Mega Reader">
+  <meta name="theme-color" content="#fffaf0">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Bookshelf -->
+  <main id="shelf" class="view">
+    <h1 class="shelf-title">Mega Reader</h1>
+    <div id="book-list" class="book-list"></div>
+  </main>
+
+  <!-- Reading page -->
+  <main id="reader" class="view" hidden>
+    <button id="home" class="round small home" type="button" aria-label="Back to the bookshelf">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M6 10v9h4.5v-5h3v5H18v-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <button id="prev" class="round arrow prev" type="button" aria-label="Back a page"></button>
+
+    <div class="stage">
+      <div id="page-picture" class="picture"></div>
+    </div>
+
+    <button id="next" class="round arrow next" type="button" aria-label="Next page"></button>
+
+    <div class="text-row">
+      <button id="speak" class="round small speak" type="button" aria-label="Read the sentence aloud">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <p id="sentence" class="sentence"></p>
+    </div>
+
+    <nav id="dots" class="dots"></nav>
+  </main>
+
+  <!-- Celebration -->
+  <main id="celebrate" class="view" hidden>
+    <div id="confetti" class="confetti" aria-hidden="true"></div>
+    <div class="star" aria-hidden="true">&#9733;&#xFE0E;</div>
+    <h1 class="celebrate-title">You are a Mega Reader!</h1>
+    <div class="celebrate-buttons">
+      <button id="again" class="big-button" type="button">Read again</button>
+      <button id="to-shelf" class="big-button plain" type="button">Bookshelf</button>
+    </div>
+  </main>
+
+  <script src="books.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
