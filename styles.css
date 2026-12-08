@@ -5,7 +5,7 @@
   --accent-dark: #1f55b5;
   --highlight: #ffe066;
   --soft: #e9e2d3;
-  --text-size: clamp(34px, 5.8vmin, 56px);
+  --text-size: clamp(38px, 6.8vmin, 64px);
   --safe-t: env(safe-area-inset-top, 0px);
   --safe-r: env(safe-area-inset-right, 0px);
   --safe-b: env(safe-area-inset-bottom, 0px);
