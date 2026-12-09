@@ -36,5 +36,27 @@ self.MEGA_BOOKS = [
       "Now the cat can fart all it likes!",
       "But who will get a peg for the cat?"
     ]
+  },
+  {
+    id: "stinky-visit",
+    title: "Sam and the Stinky Visit",
+    pronounce: { "ah-choo": "achoo" },
+    pages: [
+      "Sam wanted to visit his friend Ben.",
+      "\"Do not come in!\" said Ben. \"Your cat is too stinky!\"",
+      "Sam gave Ben a peg for his nose.",
+      "\"Now you can come in,\" said Ben.",
+      "Next, Sam wanted to visit his friend Kim.",
+      "\"Do not come in!\" said Kim. \"Your cat is too stinky!\"",
+      "Sam gave Kim a peg for her nose.",
+      "\"Now you can come in,\" said Kim.",
+      "Then Sam wanted to visit his friend Tom.",
+      "\"Do not come in!\" said Tom. \"Your cat is too stinky!\"",
+      "Sam gave Tom a peg for his nose.",
+      "\"Now you can come in,\" said Tom.",
+      "Then Sam, Ben, Kim and Tom all began to sneeze.",
+      "\"Ah-choo!\" The pegs flew off!",
+      "\"Oh no!\" they said. \"The cat is still stinky!\""
+    ]
   }
 ];
