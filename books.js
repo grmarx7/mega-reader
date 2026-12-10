@@ -58,5 +58,28 @@ self.MEGA_BOOKS = [
       "\"Ah-choo!\" The pegs flew off!",
       "\"Oh no!\" they said. \"The cat is still stinky!\""
     ]
+  },
+  {
+    id: "stinky-rocket",
+    title: "Sam and the Stinky Rocket",
+    pronounce: {},
+    pages: [
+      "Sam had a big box.",
+      "Sam said, \"I want to make the box into a rocket.\"",
+      "\"I will put paint on the box,\" said Sam.",
+      "Sam put paint on the box to look like a rocket.",
+      "\"I will put rocket parts on the box,\" said Sam.",
+      "Sam put rocket parts and a big engine on the box.",
+      "\"The rocket is done!\" said Sam.",
+      "\"I am so sad that the rocket will not blast off,\" said Sam.",
+      "Sam sat in the box and cried.",
+      "Sam's cat came into the box and sat next to Sam.",
+      "Sam put a peg on his nose.",
+      "Sam said, \"I am sorry, stinky cat. The rocket will not go.\"",
+      "The cat looked at Sam. The cat smiled at Sam. The cat farted.",
+      "The fart was so BIG and so powerful that it made the rocket blast off the ground!",
+      "\"That was the biggest fart I have ever seen!\" said Sam. The box flew into outer space.",
+      "Sam and the cat had so much fun."
+    ]
   }
 ];
