@@ -81,5 +81,44 @@ self.MEGA_BOOKS = [
       "\"That was the biggest fart I have ever seen!\" said Sam. The box flew into outer space.",
       "Sam and the cat had so much fun."
     ]
+  },
+  {
+    id: "dad-magic",
+    title: "Dad Needed Magic",
+    pronounce: {},
+    pages: [
+      "Sam lived with his dad and a fat ginger cat called Pickle.",
+      "Pickle slept all day on the sofa. Sometimes he did a little fart.",
+      "\"Pickle!\" said Sam, holding his nose. \"That is so stinky!\"",
+      "One sunny morning, Dad went out into the garden.",
+      "\"Look at these lovely roses,\" he said. He bent down and gave them a big sniff.",
+      "CRACK!",
+      "\"Ow! My nose!\" cried Dad. His nose had gone all wonky, like a bent banana.",
+      "Sam ran to help. Just then, Pickle strolled out of the house.",
+      "He sat down next to Dad, lifted his tail and farted.",
+      "A green cloud floated up into the air. Dad sniffed it.",
+      "\"Yuck!\" he said.",
+      "Then his nose went POP! It was perfectly straight again.",
+      "Sam's mouth fell open. \"Dad,\" he whispered. \"I think Pickle is magic.\"",
+      "Dad laughed. \"Don't be silly, Sam. Magic cats aren't real.\"",
+      "But the next day, Gransie baked chocolate chip cookies. The whole kitchen smelled warm and sweet.",
+      "Dad took a big, happy sniff.",
+      "Drip… drip… drip.",
+      "His eye went red and began to bleed.",
+      "\"Oh no!\" cried Gransie. \"Somebody get a plaster!\"",
+      "\"We don't need a plaster,\" said Sam. \"We need Pickle!\"",
+      "Sam found Pickle asleep in the washing basket.",
+      "He carried him into the kitchen and held him up next to Dad.",
+      "Pickle yawned. Then he farted.",
+      "Dad's eye stopped dripping straight away. It was as good as new.",
+      "\"Well, I never,\" said Gransie.",
+      "After that, Dad had to be very careful.",
+      "He walked past the flower shop with his nose pinched shut.",
+      "He ate his toast without smelling it.",
+      "When Sam's birthday cake came out, Dad wore a clothes peg on his nose.",
+      "\"Happy birthday, Sam!\" he said, in a funny, squashed-up voice.",
+      "But wherever Dad went, Pickle went too, just in case.",
+      "And every time something nice made Dad's nose go CRACK or his eye go drip, Pickle was ready to fart."
+    ]
   }
 ];
