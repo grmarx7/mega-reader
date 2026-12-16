@@ -245,11 +245,17 @@
     return book && book.pronounce && book.pronounce[clean.toLowerCase().replace('’', "'")];
   }
 
+  // Shouty words like "WHOOSH" or "NO" are spoken in lower case so the voice
+  // says the word instead of spelling out the letters.
+  function speakable(s) {
+    return s.replace(/[A-Z]{2,}/g, (w) => w.toLowerCase());
+  }
+
   function sayWord(btn) {
     if (!synth) return;
     const clean = cleanWord(btn.textContent);
     if (!clean) return;
-    utter(override(clean) || clean);
+    utter(override(clean) || speakable(clean));
     btn.classList.add('speaking');
   }
 
@@ -268,7 +274,7 @@
       const clean = cleanWord(raw);
       const o = override(clean);
       starts.push(text.length);
-      text += (o ? raw.replace(clean, o) : raw) + ' ';
+      text += (o ? raw.replace(clean, o) : speakable(raw)) + ' ';
     });
 
     const { u, live } = utter(text.trim());

@@ -120,5 +120,32 @@ self.MEGA_BOOKS = [
       "But wherever Dad went, Pickle went too, just in case.",
       "And every time something nice made Dad's nose go CRACK or his eye go drip, Pickle was ready to fart."
     ]
+  },
+  {
+    id: "pickle-kite",
+    title: "Pickle and the Kite",
+    pronounce: {},
+    pages: [
+      "Sam had a new kite. It was red and blue with a long tail.",
+      "Sam wanted to fly it high in the sky. \"Come on, kite! Let's fly!\" said Sam.",
+      "But there was no wind.",
+      "Sam ran up and down the garden. He ran as fast as he could.",
+      "But the kite would not fly. \"I am sad because my kite will not fly,\" said Sam.",
+      "Just then, Pickle came out of the house. He sat down next to Sam.",
+      "Pickle looked at the kite. Then Pickle lifted his tail. He did a HUGE fart!",
+      "WHOOSH! The kite shot up into the sky.",
+      "But the kite string was wrapped around Pickle's tummy!",
+      "Up went Pickle, flying into the sky. Sam looked up. \"My cat is flying!\"",
+      "Pickle did another huge fart. The kite flew even higher!",
+      "Pickle did another fart, and then another. Every fart made the kite fly faster and higher.",
+      "Pickle was having the ride of his life!",
+      "But then something went wrong.",
+      "Pickle lifted his tail, but nothing came out. He tried again, but he had no more farts!",
+      "The kite stopped flying. Down came Pickle, faster and faster!",
+      "SPLAT! Pickle landed in the big muddy puddle.",
+      "Sam ran over to give him a hug. \"You were the best kite ever!\" said Sam.",
+      "Pickle smiled. Then his tummy made a funny noise.",
+      "\"OH NO!\" shouted Sam. \"NOT AGAIN!\""
+    ]
   }
 ];
