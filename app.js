@@ -127,13 +127,25 @@
 
     const sentence = el('sentence');
     const fresh = sentence.cloneNode(false); // new node so the fade-in replays
-    book.pages[pageIndex].split(/\s+/).filter(Boolean).forEach((w) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'word';
-      btn.textContent = w;
-      btn.addEventListener('click', () => sayWord(btn));
-      fresh.append(btn);
+    // Longer pages get smaller text so the picture keeps its space.
+    // A line break (\n) in the page text starts a new paragraph.
+    const pageText = book.pages[pageIndex];
+    fresh.classList.toggle('long', pageText.length > 110);
+    fresh.classList.toggle('very-long', pageText.length > 150);
+    pageText.split('\n').forEach((para, n) => {
+      if (n > 0) {
+        const br = document.createElement('span');
+        br.className = 'break';
+        fresh.append(br);
+      }
+      para.split(/\s+/).filter(Boolean).forEach((w) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'word';
+        btn.textContent = w;
+        btn.addEventListener('click', () => sayWord(btn));
+        fresh.append(btn);
+      });
     });
     sentence.replaceWith(fresh);
 

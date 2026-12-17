@@ -147,5 +147,23 @@ self.MEGA_BOOKS = [
       "Pickle smiled. Then his tummy made a funny noise.",
       "\"OH NO!\" shouted Sam. \"NOT AGAIN!\""
     ]
+  },
+  {
+    id: "pirates",
+    title: "Sam and the Pirates",
+    pronounce: {},
+    // "\n" inside a page starts a new line on screen.
+    pages: [
+      "Sam and Pickle went out on a big boat. The sun was hot and the sea was blue. Sam stood at the front of the boat.\n\"I am the captain!\" shouted Sam.",
+      "Then Sam saw a big black ship. It had a red flag with a skull on it. \"Oh no! It is a pirate ship!\" shouted Sam.",
+      "The pirate ship came closer and closer. A big hook hit the side of the boat. The pirates climbed on board with big swords and black hats. One pirate had a black eye patch.",
+      "\"Give us your boat!\" shouted the pirates.\n\"NO!\" shouted Sam. \"This is MY boat!\"\nSam picked up a big stick and ran at the pirates.",
+      "WHACK! Sam hit one pirate on the bum. BONK! He hit another pirate on the head. Sam was so strong and so brave. The pirates could not stop him!",
+      "Sam fought and fought. One by one, the pirates fell to the deck. Soon, Sam had almost won the fight.\n\"You will never beat me!\" shouted Sam.",
+      "But then Sam looked at the pirate ship. He could not believe his eyes! There were FIFTY more pirates coming. They all had swords and big black hats.\n\"Oh no!\" said Sam. \"There are too many!\"",
+      "Pickle had been sitting very still. But now he stood up. He lifted his tail and did the BIGGEST fart ever!\nA huge green cloud filled the boat.",
+      "The pirates held their noses. \"YUCK! WHAT IS THAT SMELL?\" they shouted. They ran back to their ship as fast as they could. One pirate even jumped into the sea!",
+      "Sam looked at Pickle. \"You saved us, Pickle!\" he said. \"I was strong, but you were STINKY!\"\nPickle looked very proud. Sam was the bravest boy on the sea. And Pickle was the stinkiest cat in the world."
+    ]
   }
 ];

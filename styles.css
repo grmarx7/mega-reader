@@ -212,6 +212,9 @@ button:focus-visible { outline: 4px solid var(--accent); outline-offset: 3px; }
   line-height: 1.3;
   animation: fade-in 0.25s;
 }
+.sentence.long { font-size: calc(var(--text-size) * 0.8); }
+.sentence.very-long { font-size: calc(var(--text-size) * 0.68); }
+.sentence .break { flex-basis: 100%; height: 0.3em; }
 .word {
   padding: 0 0.12em;
   border: 0;
