@@ -165,5 +165,22 @@ self.MEGA_BOOKS = [
       "The pirates held their noses. \"YUCK! WHAT IS THAT SMELL?\" they shouted. They ran back to their ship as fast as they could. One pirate even jumped into the sea!",
       "Sam looked at Pickle. \"You saved us, Pickle!\" he said. \"I was strong, but you were STINKY!\"\nPickle looked very proud. Sam was the bravest boy on the sea. And Pickle was the stinkiest cat in the world."
     ]
+  },
+  {
+    id: "brave-one",
+    title: "The Brave One",
+    pronounce: { "eeeek": "eek" },
+    pages: [
+      "One sunny day, Sam and Dad went to the zoo.\n\"I am the brave one in this family,\" said Dad, puffing out his chest.\n\"Not one thing scares me!\" Dad said.\n\"There is only one lion here, and I want to see it first!\" said Sam.\n\"I want one ice cream first,\" said Dad. \"One big one!\"",
+      "Then they came to the lion. It was the biggest one Sam had ever seen.\nThe lion opened its mouth and did one huge \"ROAR!\"\nDad jumped so high that one of his shoes flew off!",
+      "Then one of the zookeepers came running.\n\"Help, everyone!\" she shouted. \"The one and only lion has got out!\"",
+      "Dad let out one tiny squeak: \"EEEEK!\"\nHe ran so fast that his shorts fell down, and everyone could see his underpants with yellow ducks on!\nThen Dad dived head first into one of the bins.",
+      "But there was one boy who did not run away.\nThat one boy was Sam!\nSam was not scared. Not one bit!",
+      "Dad's one bare foot was sticking out of the bin.\nThe lion crept up to it and took one big sniff.\nThat one foot was SO stinky that the lion's eyes began to water!",
+      "Next, the lion licked Dad's foot: one lick, two licks, three licks!\n\"Someone help!\" giggled Dad. \"That one tickles!\"",
+      "Sam took one big, deep breath.\n\"STOP!\" he shouted, so loud that every one of the birds flew up into the sky.\n\"That one is MY dad!\"",
+      "Then Sam did one amazing thing.\nHe picked up the lion with one hand and held it high above his head!\nEveryone gasped.\nSam carried the lion back to its cage and popped it in, one paw at a time.\nWith one loud CLANG, the gate was shut.",
+      "\"Hooray for Sam!\" everyone cheered. \"He is the strongest one at the zoo!\"\nThen Dad crawled out of the bin with one fish on his head and his duck pants still showing.\n\"See?\" said Dad. \"I told you I was the brave one!\"\nSam laughed and gave Dad one big hug.\n\"No, Dad,\" said Sam. \"You are the funny one!\""
+    ]
   }
 ];

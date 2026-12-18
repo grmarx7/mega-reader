@@ -132,6 +132,7 @@
     const pageText = book.pages[pageIndex];
     fresh.classList.toggle('long', pageText.length > 110);
     fresh.classList.toggle('very-long', pageText.length > 150);
+    fresh.classList.toggle('extra-long', pageText.length > 230);
     pageText.split('\n').forEach((para, n) => {
       if (n > 0) {
         const br = document.createElement('span');
