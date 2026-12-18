@@ -49,6 +49,21 @@
     <nav id="dots" class="dots"></nav>
   </main>
 
+  <!-- Warm-up game: find every copy of one word before the story starts -->
+  <main id="warmup" class="view" hidden>
+    <button id="warmup-home" class="round small home" type="button" aria-label="Back to the bookshelf">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M6 10v9h4.5v-5h3v5H18v-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div id="warmup-field" class="warmup-field"></div>
+    <div class="warmup-bar">
+      <div class="warmup-middle">
+        <div id="warmup-target" class="warmup-target"></div>
+        <div id="warmup-count" class="warmup-count"></div>
+      </div>
+      <button id="warmup-next" class="round arrow next" type="button" aria-label="Start the story" hidden></button>
+    </div>
+  </main>
+
   <!-- Celebration -->
   <main id="celebrate" class="view" hidden>
     <div id="confetti" class="confetti" aria-hidden="true"></div>

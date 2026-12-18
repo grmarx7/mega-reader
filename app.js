@@ -6,7 +6,7 @@
   const CONFETTI = ['#ff6b6b', '#ffc93c', '#4dabf7', '#51cf66', '#b197fc', '#ff922b'];
 
   const el = (id) => document.getElementById(id);
-  const views = { shelf: el('shelf'), reader: el('reader'), celebrate: el('celebrate') };
+  const views = { shelf: el('shelf'), reader: el('reader'), warmup: el('warmup'), celebrate: el('celebrate') };
 
   let book = null;
   let pageIndex = 0;
@@ -75,7 +75,7 @@
       title.textContent = b.title;
 
       card.append(frame, title);
-      card.addEventListener('click', () => go(pageLink(b, loadPage(b.id))));
+      card.addEventListener('click', () => go(startLink(b, loadPage(b.id))));
       list.append(card);
     });
   }
@@ -95,6 +95,11 @@
 
   function pageLink(b, i) { return '#' + b.id + '/' + (i + 1); }
 
+  // A book with a warm-up game starts there when opened at the beginning.
+  function startLink(b, i) {
+    return b.warmup && i === 0 ? '#' + b.id + '/find' : pageLink(b, i);
+  }
+
   function go(hash) {
     if (location.hash === hash || (!hash && !location.hash)) route();
     else location.hash = hash;
@@ -107,6 +112,7 @@
     const b = m && books.find((x) => x.id === decodeURIComponent(m[1]));
     if (!b) { showShelf(); return; }
     if (m[2] === 'end') { book = b; celebrate(); return; }
+    if (m[2] === 'find' && b.warmup) { showWarmup(b); return; }
     const n = parseInt(m[2], 10);
     openBook(b, isNaN(n) ? loadPage(b.id) : n - 1);
   }
@@ -173,6 +179,65 @@
     const n = pageIndex + delta;
     if (n < 0) return;
     go(n >= book.pages.length ? '#' + book.id + '/end' : pageLink(book, n));
+  }
+
+  /* ---------- Warm-up game ----------
+     Number words are scattered over the page and he taps every copy of one
+     of them (set per book in books.js). The story opens once all are found. */
+
+  function showWarmup(b) {
+    book = b;
+    const w = b.warmup;
+    const total = 20;
+    const wanted = Math.min(w.count || 7, total);
+    const others = (w.others || []).filter((x) => x !== w.find);
+
+    const words = [];
+    for (let i = 0; i < wanted; i++) words.push(w.find);
+    for (let i = 0; words.length < total && others.length; i++) words.push(others[i % others.length]);
+    for (let i = words.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [words[i], words[j]] = [words[j], words[i]];
+    }
+
+    const field = el('warmup-field');
+    const count = el('warmup-count');
+    const next = el('warmup-next');
+    field.textContent = '';
+    field.classList.remove('complete');
+    count.textContent = '';
+    next.hidden = true;
+    el('warmup-target').textContent = w.show || w.find;
+    for (let i = 0; i < wanted; i++) count.append(document.createElement('span'));
+
+    let found = 0;
+    words.forEach((word) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'find-word';
+      btn.textContent = word;
+      btn.style.setProperty('--dx', Math.round(Math.random() * 30 - 15) + '%');
+      btn.style.setProperty('--dy', Math.round(Math.random() * 80 - 40) + '%');
+      btn.addEventListener('click', () => {
+        if (btn.classList.contains('found')) return;
+        if (word === w.find) {
+          btn.classList.add('found');
+          count.children[found].className = 'done';
+          found++;
+          if (found === wanted) {
+            field.classList.add('complete');
+            next.hidden = false;
+          }
+        } else {
+          btn.classList.remove('wrong');
+          void btn.offsetWidth; // restart the shake
+          btn.classList.add('wrong');
+        }
+      });
+      field.append(btn);
+    });
+
+    show('warmup');
   }
 
   /* ---------- Celebration ---------- */
@@ -324,7 +389,9 @@
   el('speak').addEventListener('click', saySentence);
   el('home').addEventListener('click', () => go(''));
   el('to-shelf').addEventListener('click', () => go(''));
-  el('again').addEventListener('click', () => go(pageLink(book, 0)));
+  el('again').addEventListener('click', () => go(startLink(book, 0)));
+  el('warmup-home').addEventListener('click', () => go(''));
+  el('warmup-next').addEventListener('click', () => go(pageLink(book, 0)));
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowRight') turn(1);

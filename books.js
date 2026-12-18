@@ -14,6 +14,11 @@
     pronounce – fix words the voice says wrongly, e.g.
                 pronounce: { "gransie": "gran-zee", "gransie's": "gran-zees" }
                 (left side in lower case; it changes the sound, not the text).
+    warmup    – a word-finding game shown before page 1, e.g.
+                warmup: { find: "one", show: "1", count: 7,
+                          others: ["two", "three", "four"] }
+                find = the word to tap, show = what goes in the box at the
+                bottom, count = how many copies, others = the other words.
 */
 self.MEGA_BOOKS = [
   {
@@ -169,6 +174,12 @@ self.MEGA_BOOKS = [
   {
     id: "brave-one",
     title: "The Brave One",
+    warmup: {
+      find: "one",
+      show: "1",
+      count: 7,
+      others: ["two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+    },
     pronounce: { "eeeek": "eek" },
     pages: [
       "One sunny day, Sam and Dad went to the zoo.\n\"I am the brave one in this family,\" said Dad, puffing out his chest.\n\"Not one thing scares me!\" Dad said.\n\"There is only one lion here, and I want to see it first!\" said Sam.\n\"I want one ice cream first,\" said Dad. \"One big one!\"",
