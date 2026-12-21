@@ -193,5 +193,28 @@ self.MEGA_BOOKS = [
       "Then Sam did one amazing thing.\nHe picked up the lion with one hand and held it high above his head!\nEveryone gasped.\nSam carried the lion back to its cage and popped it in, one paw at a time.\nWith one loud CLANG, the gate was shut.",
       "\"Hooray for Sam!\" everyone cheered. \"He is the strongest one at the zoo!\"\nThen Dad crawled out of the bin with one fish on his head and his duck pants still showing.\n\"See?\" said Dad. \"I told you I was the brave one!\"\nSam laughed and gave Dad one big hug.\n\"No, Dad,\" said Sam. \"You are the funny one!\""
     ]
+  },
+  {
+    id: "pickle-christmas",
+    title: "Pickle Saves Christmas",
+    warmup: {
+      find: "two",
+      show: "2",
+      count: 7,
+      others: ["one", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+    },
+    pronounce: {},
+    pages: [
+      "It was the night before Christmas.\nSam had two socks on his bed. One sock was for Sam and one was for Pickle.\n\"Only two more hours,\" said Dad. \"Then he will come!\"\nDad ate two mince pies. Then he ate two more.",
+      "In the night, Sam woke up.\nBUMP! BUMP! There were two big bumps in the garden.\n\"Dad! Wake up!\" said Sam.\nBut Dad just did two loud snores.",
+      "Sam put on his two boots and ran out into the snow with Pickle.\nIn the garden was a big red sleigh with two reindeer.\nA man with a long white beard sat in the sleigh. He looked very sad.",
+      "\"Help!\" said Father Christmas. \"My sleigh is stuck in the snow. My two reindeer are too tired to pull it out!\"\n\"I still have two hundred houses to visit,\" he said. \"And I have only two hours left!\"",
+      "\"I am strong,\" said Sam. \"I will push!\"\nSam gave the sleigh two big pushes. It did not move.\nSam gave it two more pushes. It was still stuck!",
+      "Then Dad came out in his duck pants.\n\"I will fix it!\" said Dad.\nDad took two steps and slipped on the ice. He slid on his bum and landed head first in the snow!\nSam could only see his two feet sticking up.",
+      "Sam looked at Pickle. Pickle looked at Sam.\n\"I have a plan,\" said Sam.\nSam and Pickle jumped onto the back of the sleigh.\n\"Hold your nose with two fingers!\" Sam told Father Christmas.",
+      "Pickle lifted his tail and did two HUGE farts.\nBANG! BANG!\nTwo green clouds shot out of the back.\nWHOOSH! The sleigh and the two reindeer flew up into the sky!",
+      "Every time the sleigh slowed down, Pickle did two more farts.\nThey went to all two hundred houses in just two minutes!\n\"That is the fastest I have ever gone!\" said Father Christmas. \"And the stinkiest!\"",
+      "In the morning, there were two presents for Sam and two presents for Pickle.\nThe tag said: \"To my two best helpers.\"\nDad came in with snow in his beard. \"Did I miss it?\" he said.\nThen Pickle's tummy made a funny noise.\n\"Oh no!\" shouted Sam. \"Not two more!\""
+    ]
   }
 ];
