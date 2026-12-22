@@ -216,5 +216,31 @@ self.MEGA_BOOKS = [
       "They went to two hundred houses in just two minutes!\n\"That was fast!\" said Father Christmas. \"And stinky!\"",
       "In the morning, there were two presents for Sam and two for Pickle.\nThen Pickle's tummy made a funny noise.\n\"Oh no!\" shouted Sam. \"Not two more!\""
     ]
+  },
+  {
+    id: "toy-factory",
+    title: "Sam and Oscar and the Toy Factory",
+    warmup: {
+      find: "two",
+      show: "2",
+      count: 7,
+      others: ["one", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+    },
+    pronounce: {},
+    pages: [
+      "Two days before Christmas, Sam, Oscar and Dad went for a walk in the forest.\nThey wanted to find the best Christmas tree.",
+      "They looked at two small trees. They looked at two tall trees.\nThen the two boys saw the biggest tree of all.",
+      "But this tree had a little red door!\nSam gave it one knock. Oscar gave it one knock.\nTwo little elves looked out.",
+      "\"We are elves,\" they said. \"We make the toys that Father Christmas gives to children. Come in and see!\"",
+      "Inside was a toy factory! A big machine made the toys.\n\"We have two hundred toys to make in two days,\" said the elves.",
+      "Sam and Oscar made two toy trains. Dad ate two candy canes.\nThen he sat on the big red button. CLUNK!",
+      "The machine stopped. Two big wheels fell off!\n\"Oh no!\" cried the two elves. \"No machine, no toys!\"",
+      "\"I will fix it!\" said Dad. He pulled with his two hands.\nRIP! His trousers split in two.\nEveryone could see his duck pants!",
+      "\"We have a plan,\" said the two boys.\nSam picked up one big wheel. Oscar picked up the other.\n\"You can do it, Oscar!\" said Sam.\n\"You can do it, Sam!\" said Oscar.",
+      "The two boys pushed the two wheels back on.\nThen they turned the two handles as fast as they could.\nThe machine was fixed!",
+      "Toys shot out of the machine.\nThe two boys made two hundred toys in just two minutes!\n\"Hooray for Sam and Oscar!\" cheered the two elves.",
+      "Father Christmas had two gold stars, one for Sam and one for Oscar.\n\"You two are my best helpers!\" he said.\nThe elves gave them the best Christmas tree to take home.",
+      "Dad carried the tree. Then he did two loud farts.\n\"Too many candy canes,\" said Dad.\nSam and Oscar put two pegs on their noses!"
+    ]
   }
 ];
