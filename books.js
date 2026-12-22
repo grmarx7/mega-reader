@@ -201,7 +201,7 @@ self.MEGA_BOOKS = [
       find: "two",
       show: "2",
       count: 7,
-      others: ["one", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+      others: ["one"]
     },
     pronounce: {},
     pages: [
@@ -224,7 +224,7 @@ self.MEGA_BOOKS = [
       find: "two",
       show: "2",
       count: 7,
-      others: ["one", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+      others: ["one"]
     },
     pronounce: {},
     pages: [
