@@ -242,5 +242,32 @@ self.MEGA_BOOKS = [
       "Father Christmas had two gold stars, one for Sam and one for Oscar.\n\"You two are my best helpers!\" he said.\nThe elves gave them the best Christmas tree to take home.",
       "Dad carried the tree. Then he did two loud farts.\n\"Too many candy canes,\" said Dad.\nSam and Oscar put two pegs on their noses!"
     ]
+  },
+  {
+    id: "lost-reindeer",
+    title: "Sam and Oscar and the Lost Reindeer",
+    warmup: {
+      find: "three",
+      show: "3",
+      count: 7,
+      others: ["one", "two"]
+    },
+    pronounce: {},
+    pages: [
+      "It was the day after Christmas.\nSam and Oscar had two new walkie-talkies.\n\"Can you hear me, Oscar? Over,\" said Sam.\n\"Yes, Sam! Over,\" said Oscar.",
+      "Sam, Oscar and Pickle went for a walk in the snowy woods.\nDad came too. He ate three mince pies on the way.",
+      "The three friends looked behind three tall trees.\nThere was a reindeer! It looked lost and sad.",
+      "CRACKLE! went the walkie-talkie.\n\"Help! I have lost one reindeer. Over,\" said a voice.\nIt was Father Christmas!",
+      "\"We have found him! Over,\" said Sam.\n\"How do we get to the North Pole? Over,\" said Oscar.",
+      "\"Let me have a go,\" said Dad. He took Sam's walkie-talkie.\n\"I know the way!\" He took three steps and fell into the deep snow.\nThe boys could only see his duck pants.",
+      "\"Go past three hills,\" said Father Christmas.\n\"Then go past three lakes. Then look for the red light. Over.\"",
+      "\"That is too far to walk,\" said Sam.\n\"And the reindeer is too tired to fly,\" said Oscar.\n\"We have a plan!\" said the two boys.",
+      "Sam, Oscar and Pickle got on the reindeer.\n\"Hold your nose!\" said Sam.\nPickle lifted his tail and did three HUGE farts.\nBANG! BANG! BANG!",
+      "WHOOSH! Up they went.\nSam held on to the reindeer. Oscar held the walkie-talkie.\n\"You can do it, Oscar!\" said Sam.\n\"You can do it, Sam!\" said Oscar.",
+      "They flew past three hills. They flew past three lakes.\n\"I can see the red light! Over,\" said Oscar.",
+      "Father Christmas gave the reindeer a big hug.\n\"You three are my best helpers!\" he said.\nThere were three hot chocolates, one for Sam, one for Oscar and one for Pickle.",
+      "Then the three friends flew home.\nSam and Oscar got into bed.\nCRACKLE! went the walkie-talkie.",
+      "\"Boys? I am still stuck in the snow. Over,\" said Dad.\nThen there were three loud farts.\n\"Too many mince pies. Over.\""
+    ]
   }
 ];
